@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <g id="tower">
+      <path d="M0 400 V190 l10 -14 V140 l9 -12 V104 l8 -10 V60 h4 V94 l8 10 V128 l9 12 V176 l10 14 V400 z" fill="#f4ecd8"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" fill="#0b5563"/>
+  <circle cx="256" cy="232" r="118" fill="#e9b44c"/>
+  <use href="#tower" transform="translate(170 0)"/>
+  <use href="#tower" transform="translate(284 0)"/>
+  <rect x="228" y="250" width="56" height="10" fill="#f4ecd8"/>
+  <rect x="0" y="400" width="512" height="112" fill="#08404a"/>
+  <g stroke="#7cc9d4" stroke-width="6" stroke-linecap="round" opacity="0.7">
+    <line x1="130" y1="430" x2="220" y2="430"/>
+    <line x1="290" y1="452" x2="390" y2="452"/>
+  </g>
+</svg>

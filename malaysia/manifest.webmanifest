@@ -1,0 +1,17 @@
+{
+  "name": "Malaysia audio guide",
+  "short_name": "Malaysia",
+  "description": "Offline audio guide to Penang, Kuala Lumpur, Malacca and Genting.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0b5563",
+  "background_color": "#fbfaf7",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

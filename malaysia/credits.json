@@ -1,0 +1,482 @@
+{
+ "a00-welcome": {
+  "title": "Ships in the Malacca Strait.jpg",
+  "author": "ZoschH",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ships_in_the_Malacca_Strait.jpg"
+ },
+ "a01-flight": {
+  "title": "Aerial of Penang 2023 08.jpg",
+  "author": "Pangalau",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aerial_of_Penang_2023_08.jpg"
+ },
+ "a02-words": {
+  "title": "Jalan Kampung Padas street sign 20250615 155724.jpg",
+  "author": "Taufik",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Jalan_Kampung_Padas_street_sign_20250615_155724.jpg"
+ },
+ "a03-rani": {
+  "title": "Lakshmi Sahgal saluting as part of the Indian National Army.jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Lakshmi_Sahgal_saluting_as_part_of_the_Indian_National_Army.jpg"
+ },
+ "b00-george-town": {
+  "title": "Heritage buildings on Lebuh Armenian in George Town, Penang - 53799437138.jpg",
+  "author": "philip.mallis",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Heritage_buildings_on_Lebuh_Armenian_in_George_Town,_Penang_-_53799437138.jpg"
+ },
+ "b01-kapitan-keling-mosque": {
+  "title": "Penang Malaysia Masjid-Kapitan-Keling-01.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia_Masjid-Kapitan-Keling-01.jpg"
+ },
+ "b02-sri-mahamariamman": {
+  "title": "Sri Mahamariamman Temple, Georgetown-01.jpg",
+  "author": "Sin-siōng",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sri_Mahamariamman_Temple,_Georgetown-01.jpg"
+ },
+ "b03-little-india": {
+  "title": "Lebuh Penang in Little India in George Town, Penang - 53829946466.jpg",
+  "author": "philip.mallis",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lebuh_Penang_in_Little_India_in_George_Town,_Penang_-_53829946466.jpg"
+ },
+ "b04-goddess-of-mercy-st-george": {
+  "title": "Malaysia - 090 - Penang - Goddess of Mercy Temple (3923017764).jpg",
+  "author": "McKay Savage from London, UK",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Malaysia_-_090_-_Penang_-_Goddess_of_Mercy_Temple_(3923017764).jpg"
+ },
+ "b05-khoo-kongsi": {
+  "title": "Khoo Kongsi (I).jpg",
+  "author": "Supanut Arunoprayote",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Khoo_Kongsi_(I).jpg"
+ },
+ "b06-hock-teik-1867": {
+  "title": "Hock Teik Cheng Sin Temple 2.jpg",
+  "author": "Christophe95",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hock_Teik_Cheng_Sin_Temple_2.jpg"
+ },
+ "b07-armenian-street": {
+  "title": "Lebuh Armenian in central George Town, Penang.jpg",
+  "author": "Philip Mallis",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lebuh_Armenian_in_central_George_Town,_Penang.jpg"
+ },
+ "b08-clan-jetties": {
+  "title": "Cmglee Penang Chew Jetty view.jpg",
+  "author": "Cmglee",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cmglee_Penang_Chew_Jetty_view.jpg"
+ },
+ "b09-peranakan-mansion": {
+  "title": "Pinang Peranakan Mansion (I).jpg",
+  "author": "Supanut Arunoprayote",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pinang_Peranakan_Mansion_(I).jpg"
+ },
+ "b10-blue-mansion": {
+  "title": "Penang Malaysia- Cheong-Fatt-Tze-Mansion-01.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia-_Cheong-Fatt-Tze-Mansion-01.jpg"
+ },
+ "b11-hin-bus-depot": {
+  "title": "Cmglee Penang Hin Bus Depot interior.jpg",
+  "author": "Cmglee",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cmglee_Penang_Hin_Bus_Depot_interior.jpg"
+ },
+ "b12-street-art": {
+  "title": "Penang - Little Children on a Bicycle.JPG",
+  "author": "Azreey",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Penang_-_Little_Children_on_a_Bicycle.JPG"
+ },
+ "b13-penang-museums": {
+  "title": "Penang State Museum (29.07.2026) 25.jpg",
+  "author": "LEE 003",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Penang_State_Museum_(29.07.2026)_25.jpg"
+ },
+ "b15-protestant-cemetery": {
+  "title": "The Old Protestant Cemetery - panoramio.jpg",
+  "author": "Alexey Komarov",
+  "license": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Old_Protestant_Cemetery_-_panoramio.jpg"
+ },
+ "b17-jewish-cemetery": {
+  "title": "Penang-jewish-cemetery-entrance.jpg",
+  "author": "Techielaw",
+  "license": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Penang-jewish-cemetery-entrance.jpg"
+ },
+ "b18-fort-cornwallis": {
+  "title": "Fort Cornwallis Penang Dec 2006 005.jpg",
+  "author": "Gryffindor",
+  "license": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Fort_Cornwallis_Penang_Dec_2006_005.jpg"
+ },
+ "b19-shophouses": {
+  "title": "Penang shophouses, Magazine Road, George Town.jpg",
+  "author": "Vnonymous",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Penang_shophouses,_Magazine_Road,_George_Town.jpg"
+ },
+ "c01-kek-lok-si": {
+  "title": "Kek Lok Si Temple (I).jpg",
+  "author": "Supanut Arunoprayote",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si_Temple_(I).jpg"
+ },
+ "c02-penang-hill": {
+  "title": "Funicular approaching top of Penang Hill.JPG",
+  "author": "Hzh",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Funicular_approaching_top_of_Penang_Hill.JPG"
+ },
+ "c03-thai-burmese-temples": {
+  "title": "Penang Malaysia Wat-Chaiya-Mangkalaram-Temple-01.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia_Wat-Chaiya-Mangkalaram-Temple-01.jpg"
+ },
+ "c04-chettiar-temple": {
+  "title": "Waterfall Temple.jpg",
+  "author": "HundenvonPenang",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Waterfall_Temple.jpg"
+ },
+ "d00-hawker": {
+  "title": "Char Koay Teow and Mee hawker stall on Lebuh Kimberley (Kimberley Street) in George Town, Penang - 53799618700.jpg",
+  "author": "philip.mallis",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Char_Koay_Teow_and_Mee_hawker_stall_on_Lebuh_Kimberley_(Kimberley_Street)_in_George_Town,_Penang_-_53799618700.jpg"
+ },
+ "d01-nasi-kandar": {
+  "title": "Nasi kandar - 01.jpg",
+  "author": "Wiki Asmah",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nasi_kandar_-_01.jpg"
+ },
+ "d02-assam-laksa": {
+  "title": "Assam Laksa, Air Itam, Penang.JPG",
+  "author": "DTW",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Assam_Laksa,_Air_Itam,_Penang.JPG"
+ },
+ "d03-char-koay-teow": {
+  "title": "Malaysian Char Kuey Teow.jpg",
+  "author": "Foodi-elaine",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Malaysian_Char_Kuey_Teow.jpg"
+ },
+ "d04-hokkien-mee": {
+  "title": "Penang Hokkien Prawn Noodles.JPG",
+  "author": "Dreamtrooper",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Penang_Hokkien_Prawn_Noodles.JPG"
+ },
+ "d05-cendol": {
+  "title": "Cendol penang.jpg",
+  "author": "CherylGarnet",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cendol_penang.jpg"
+ },
+ "d06-apom": {
+  "title": "Giant Apam Balik.jpg",
+  "author": "Yun Huang Yong",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Giant_Apam_Balik.jpg"
+ },
+ "d07-nyonya-kuih": {
+  "title": "Nyonya kuih, Ipoh, Malaysia.jpg",
+  "author": "Sharon Hahn Darlin",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nyonya_kuih,_Ipoh,_Malaysia.jpg"
+ },
+ "d08-nutmeg": {
+  "title": "Nutmeg - three Maces.jpg",
+  "author": "Ramesh NG",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nutmeg_-_three_Maces.jpg"
+ },
+ "k00-train": {
+  "title": "20240502 Class 93 ETS 204 train at Ipoh Railway Station, Malaysia.jpg",
+  "author": "philip.mallis",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:20240502_Class_93_ETS_204_train_at_Ipoh_Railway_Station,_Malaysia.jpg"
+ },
+ "k01-kuala-lumpur": {
+  "title": "Kuala Lumpur Malaysia Skyline-03.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Skyline-03.jpg"
+ },
+ "k02-confluence-masjid-jamek": {
+  "title": "Kuala Lumpur Malaysia Masjid-Jamek-03.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Masjid-Jamek-03.jpg"
+ },
+ "k03-sultan-abdul-samad": {
+  "title": "Kuala Lumpur Malaysia Sultan-Abdul-Samad-Building-05.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Sultan-Abdul-Samad-Building-05.jpg"
+ },
+ "k04-dataran-merdeka": {
+  "title": "Kuala Lumpur Malaysia Dataran-Merdeka-Fountain-01.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Dataran-Merdeka-Fountain-01.jpg"
+ },
+ "k05-petaling-street": {
+  "title": "Kuala Lumpur. Jalan Petaling. 2019-12-07 16-40-19.jpg",
+  "author": "Shesmax",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur._Jalan_Petaling._2019-12-07_16-40-19.jpg"
+ },
+ "k06-sin-sze-si-ya": {
+  "title": "Sin Sze Si Ya Temple KL (2022-05) - img 05.jpg",
+  "author": "Chainwit",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sin_Sze_Si_Ya_Temple_KL_(2022-05)_-_img_05.jpg"
+ },
+ "k07-stadium-merdeka": {
+  "title": "Kuala Lumpur Malaysia Stadium-Merdeka-05.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Stadium-Merdeka-05.jpg"
+ },
+ "k08-petronas-towers": {
+  "title": "2016 Kuala Lumpur, Petronas Towers (26).jpg",
+  "author": "Marcin Konsek",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2016_Kuala_Lumpur,_Petronas_Towers_(26).jpg"
+ },
+ "k09-brickfields": {
+  "title": "Kuala Lumpur. Brickfields. Little India Fountain. 2019-12-14 09-25-26.jpg",
+  "author": "Shesmax",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur._Brickfields._Little_India_Fountain._2019-12-14_09-25-26.jpg"
+ },
+ "k10-kampung-baru": {
+  "title": "Kampung Baru Kuala Lumpur 20230317.jpg",
+  "author": "InterEdit88",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kampung_Baru_Kuala_Lumpur_20230317.jpg"
+ },
+ "k11-malaysian-art": {
+  "title": "Balai Seni Lukis Negara 2007 (P).jpg",
+  "author": "Gryffindor, stitched by Marku1988",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Balai_Seni_Lukis_Negara_2007_(P).jpg"
+ },
+ "n00-iamm-building": {
+  "title": "Islamic Arts Museum Malaysia Exterior (May 2022) - img 02.jpg",
+  "author": "Chainwit",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Islamic_Arts_Museum_Malaysia_Exterior_(May_2022)_-_img_02.jpg"
+ },
+ "n12-muzium-negara": {
+  "title": "National Museum (Malaysia) in May 2020.jpg",
+  "author": "Renek78",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:National_Museum_(Malaysia)_in_May_2020.jpg"
+ },
+ "p01-batu-statue-steps": {
+  "title": "Batu Caves Murugan Statue and Stairs 2015.jpg",
+  "author": "KQuhen",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Batu_Caves_Murugan_Statue_and_Stairs_2015.jpg"
+ },
+ "p02-temple-cave": {
+  "title": "Batu Caves Dark Cave Interior 2015.jpg",
+  "author": "KQuhen",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Batu_Caves_Dark_Cave_Interior_2015.jpg"
+ },
+ "p03-ban-of-1916": {
+  "title": "Gombak Selangor Batu-Caves-11.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gombak_Selangor_Batu-Caves-11.jpg"
+ },
+ "p04-thaipusam": {
+  "title": "Thaipusam 2025 Crowded Walkway Facing Lord Murugan Statue at Batu Caves (250211).jpg",
+  "author": "*angys*",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Thaipusam_2025_Crowded_Walkway_Facing_Lord_Murugan_Statue_at_Batu_Caves_(250211).jpg"
+ },
+ "p05-sri-mahamariamman-kl": {
+  "title": "Sri Mahamariamman Temple Kuala Lumpur.jpg",
+  "author": "Philip Nalangan",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sri_Mahamariamman_Temple_Kuala_Lumpur.jpg"
+ },
+ "p06-thean-hou": {
+  "title": "Thean Hou Temple outview (220116).jpg",
+  "author": "*angys*",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Thean_Hou_Temple_outview_(220116).jpg"
+ },
+ "q01-nasi-lemak": {
+  "title": "Nasi lemak on banana leaf.jpg",
+  "author": "Jpatokal",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nasi_lemak_on_banana_leaf.jpg"
+ },
+ "q02-kl-hokkien-mee": {
+  "title": "KL hokkien mee.jpg",
+  "author": "brown_colour",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:KL_hokkien_mee.jpg"
+ },
+ "q03-banana-leaf": {
+  "title": "Banana leaf Fish curry and rice.jpg",
+  "author": "Yakshitha",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Banana_leaf_Fish_curry_and_rice.jpg"
+ },
+ "q04-mamak": {
+  "title": "Roti Canai - Old Town Kopitiam Mamak AUD4 (4273370187).jpg",
+  "author": "Alpha from Melbourne, Australia",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Roti_Canai_-_Old_Town_Kopitiam_Mamak_AUD4_(4273370187).jpg"
+ },
+ "q05-kopitiam": {
+  "title": "Tong Guan Nyonya Kopitiam.jpg",
+  "author": "Chongkian",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Tong_Guan_Nyonya_Kopitiam.jpg"
+ },
+ "m00-road": {
+  "title": "Traditional Negri kampung house.jpg",
+  "author": "AyyanD",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Traditional_Negri_kampung_house.jpg"
+ },
+ "m01-malacca": {
+  "title": "Melaka (Malacca) River.jpg",
+  "author": "Engin Akyurt - Pixabay",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Melaka_(Malacca)_River.jpg"
+ },
+ "m02-dutch-square": {
+  "title": "2016 Malakka, Plac Holenderski (03).jpg",
+  "author": "Marcin Konsek",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2016_Malakka,_Plac_Holenderski_(03).jpg"
+ },
+ "m03-st-pauls-hill": {
+  "title": "1521 St Paul's Church (Ruins) - Tombstones.jpg",
+  "author": "Natalie.Thoo",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:1521_St_Paul%27s_Church_(Ruins)_-_Tombstones.jpg"
+ },
+ "m04-a-famosa": {
+  "title": "2016 Malakka, A Famosa (01).jpg",
+  "author": "Marcin Konsek",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2016_Malakka,_A_Famosa_(01).jpg"
+ },
+ "m05-cheng-hoon-teng": {
+  "title": "Melaka - Cheng Hoon Teng Temple.jpg",
+  "author": "P. Hughes",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Melaka_-_Cheng_Hoon_Teng_Temple.jpg"
+ },
+ "m06-kampung-kling-mosque": {
+  "title": "2016 Malakka, Meczet Kampung Kling (01).jpg",
+  "author": "Marcin Konsek",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2016_Malakka,_Meczet_Kampung_Kling_(01).jpg"
+ },
+ "m07-vinayagar-temple": {
+  "title": "2016 Malakka, Świątynia Sri Poyyatha Vinayagar Moorthi (01).jpg",
+  "author": "Marcin Konsek",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2016_Malakka,_%C5%9Awi%C4%85tynia_Sri_Poyyatha_Vinayagar_Moorthi_(01).jpg"
+ },
+ "m08-bukit-cina": {
+  "title": "Melaka Malaysia Chinese-Cemetery-at-Bukit-Cina-04.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Melaka_Malaysia_Chinese-Cemetery-at-Bukit-Cina-04.jpg"
+ },
+ "m09-baba-nyonya-museum": {
+  "title": "Baba and Nyonya House Museum Exterior.jpg",
+  "author": "Azuladnan",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Baba_and_Nyonya_House_Museum_Exterior.jpg"
+ },
+ "m10-kampung-chitty": {
+  "title": "Chitti Village.JPG",
+  "author": "Chongkian",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chitti_Village.JPG"
+ },
+ "m11-portuguese-settlement": {
+  "title": "Melaka, Malaysia Portuguese Settlement, March 2023 - Welcome to Rio.jpg",
+  "author": "Sharon Hahn Darlin",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Melaka,_Malaysia_Portuguese_Settlement,_March_2023_-_Welcome_to_Rio.jpg"
+ },
+ "m12-kampung-morten": {
+  "title": "Villa Sentosa.JPG",
+  "author": "Chongkian",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Villa_Sentosa.JPG"
+ },
+ "m13-heeren-jonker": {
+  "title": "Malacca Malaysia Jonker-Walk-Arch-and-Tamil-Methodist-Church-01.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Malacca_Malaysia_Jonker-Walk-Arch-and-Tamil-Methodist-Church-01.jpg"
+ },
+ "m14-chicken-rice-balls": {
+  "title": "Chicken rice balls in Melaka.jpg",
+  "author": "Yun Huang Yong from Harbord, Australia",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chicken_rice_balls_in_Melaka.jpg"
+ },
+ "m15-nyonya-laksa": {
+  "title": "Nyonya Laksa (Homemade).jpg",
+  "author": "Giddy98",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nyonya_Laksa_(Homemade).jpg"
+ },
+ "m16-cendol-gula-melaka": {
+  "title": "Chendol at Cendol Melaka, Changi Village.jpg",
+  "author": "Orderinchaos",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chendol_at_Cendol_Melaka,_Changi_Village.jpg"
+ },
+ "g01-lim-goh-tong-road": {
+  "title": "View from Awana Skyway (230918) 25.jpg",
+  "author": "*angys*",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:View_from_Awana_Skyway_(230918)_25.jpg"
+ },
+ "g02-chin-swee-temple": {
+  "title": "Genting-Highlands Malaysia Chin-Swee-Caves-Temple-02.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Genting-Highlands_Malaysia_Chin-Swee-Caves-Temple-02.jpg"
+ },
+ "g03-cloud-forest": {
+  "title": "Among The Clouds (26924969).jpeg",
+  "author": "Alfaisal Albakri",
+  "license": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Among_The_Clouds_(26924969).jpeg"
+ }
+}

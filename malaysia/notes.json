@@ -1,0 +1,2168 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "id": "before-you-fly",
+   "title": "Before you fly",
+   "dates": "Before 27 Nov",
+   "blocks": [
+    {
+     "heading": "Entry and arrival card",
+     "items": [
+      {
+       "t": "Arrival card (MDAC): fill it in online now, free",
+       "sub": "Official site only: imigresen-online.imi.gov.my/mdac/main. Opens 3 days before arrival; some sources say 48 hours.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Indian passports: visa-free up to 30 days until 31 Dec 2026",
+       "sub": "You leave 6 Dec, so you are covered. Check the Malaysian High Commission page if in doubt.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Passport valid 6 months; keep onward ticket and hotel proof handy",
+       "sub": "Advised, not a confirmed checkpoint rule.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Money, phone, rides",
+     "items": [
+      {
+       "t": "Carry cash: hawker stalls are mostly cash",
+       "sub": "Many take DuitNow QR, but that needs a Malaysian bank app. General knowledge, not sourced.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Touch 'n Go eWallet tourist sign-up is for ASEAN passports only",
+       "sub": "You are probably not eligible (inference). Physical card for buses and trains: sources differ.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Tourist SIM about RM35 for 100 GB, 15 days (one source)",
+       "sub": "CelcomDigi, Maxis (Hotlink), U Mobile. Passport needed. An eSIM bought beforehand skips the queue.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Grab works in all four places; use it for rides",
+       "sub": "Penang airport to George Town: Grab RM30-50, taxi coupon RM45-55, bus 401E RM2.70-4 (45-75 min).",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Plugs, dress, safety",
+     "items": [
+      {
+       "t": "Plugs are Type G (British), 240 V; bring an adapter",
+       "sub": "General knowledge, not sourced in the notes.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Mosques and temples: cover shoulders and knees; shoes off",
+       "sub": "KL mosques lend robes per guides; no source says Malacca mosques do, so carry a scarf.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Pork is common at Chinese hawkers: look for 'non-halal' signs",
+       "sub": "Muslim stalls show the JAKIM halal logo. Not verified in the research.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Bag snatching by motorbike is the main street crime",
+       "sub": "Worst in Bukit Bintang and KLCC. Carry the bag away from the road, phone out of sight.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Weather and rain pattern",
+     "items": [
+      {
+       "t": "Late Nov to early Dec is monsoon season; expect afternoon storms",
+       "sub": "West coast is wetter than Jan-Feb. KL and Malacca get 3-6pm downpours; Penang is a bit drier.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Plan outdoor and hill visits for the morning; keep an umbrella",
+       "sub": "From the climate notes, not an official forecast.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "KL highs about 30-32 C, lows about 23 C; Genting 16-24 C and misty",
+       "sub": "KL rainfall figures differ by source. Genting temperature is general knowledge.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Sunset is about 7:00pm in all three cities",
+       "sub": "Computed, plus or minus 2 min. Penang 7:11am-7:01pm; KL 7:02am-6:59pm; Malacca 6:58am-6:59pm.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "penang",
+   "title": "Penang",
+   "dates": "27-30 Nov",
+   "blocks": [
+    {
+     "heading": "What's on these dates",
+     "items": [
+      {
+       "t": "George Town Literary Festival, Fri 27 to Sun 29 Nov: free with a pass",
+       "sub": "Register on CloudJoi for a QR code. Venues: Bangunan UAB and Wisma Yeap Chor Ee.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Festival daily hours: Fri 10am-10pm, Sat 8:30am-9:30pm, Sun 10am-8:30pm",
+       "sub": "From a lead only; the festival pages give no hours.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Fri 27: Tan Twan Eng talk; 'A City You Can Taste'; 'Atlas of Islands and Tides'",
+       "sub": "Session times not published. You land in the evening, so you may miss them.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Sat 28: protest and dissent session. Sun 29: K.S. Maniam's 'The Return'",
+       "sub": "The Return is the classic Malaysian-Indian novel; 45th-anniversary chat. Times not published.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Poetic Choreographies, Hin Bus Depot Residency Space, to 29 Nov",
+       "sub": "Run dates confirmed. Sat 28 Nov 6pm, RM30 at the door comes from a lead only.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Tan Twan Eng heritage walk, Sun 29 Nov, RM90",
+       "sub": "Lead only; no listing found.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Hin Bus Depot: 'Thread & Harbour' group show, 20 Nov-27 Dec",
+       "sub": "Gallery Mon-Fri 12-7pm, Sat-Sun 10am-7pm. Free.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Hin market: Fri 27 12-7pm; Sat 28 and Sun 29 10am-5pm; free",
+       "sub": "Sources differ: one says an 11am start; stalls thin out after about 3pm.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Macalister museum branch is free until 30 Nov, your last day",
+       "sub": "Whether Mon 30 itself is free is not stated.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "'Up In The Air' (Thomas Powell), Cultprint by ZACH Studio, to 6 Dec",
+       "sub": "Listing snippet only; venue open days not known.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "ChinaHouse gallery: 'Men with Plants IV'",
+       "sub": "Sources differ: ends 30 Oct or 30 Nov. Check on site; the building and cafes are open.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Penang International Dragon Boat Regatta, 20 Nov-6 Dec",
+       "sub": "Lead only; no venue or race days given.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Closed days to plan around",
+     "items": [
+      {
+       "t": "Fri 27 (evening arrival): both state museums are closed all day",
+       "sub": "Penang State Museum and the Macalister branch both shut on Fridays.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Fri 27: Hameediyah may be closed or short; Time Out lists no Friday",
+       "sub": "Night food that day: Kimberley St from 5:30pm, Line Clear, Deen Maju to 10-11pm.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Sat 28: nothing in the notes closes; best day for the Siam Road char koay teow",
+       "sub": "Air Itam laksa (11am-6pm) is open; Hin market is on.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Sun 29: Sun Yat-sen Museum may be closed; Batik Painting Museum unclear",
+       "sub": "Batik: a 2013 page says closed Sundays; newer listings say daily. Call +604-262 4800.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Sun 29: Toh Soon kopitiam closed; Siam Road CKT shut on Sundays in some listings",
+       "sub": "Hin Bus Depot is at its best today.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Mon 30: Siam Road CKT and Air Itam laksa are closed",
+       "sub": "Laksa stall is weekends only. Both state museums are open Mon.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Mon 30: Teochew Puppet House may be shut (Mon or Wed); Moh Teng Pheow maybe Mon",
+       "sub": "Listings conflict for both.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Hours and prices",
+     "items": [
+      {
+       "t": "Kapitan Keling Mosque: free; about 1-5pm Sat-Thu, 3-5pm Fri",
+       "sub": "Listings conflict. Shoes off, modest dress, avoid prayer times.",
+       "flag": "unverified",
+       "track": "b01-kapitan-keling-mosque"
+      },
+      {
+       "t": "Sri Mahamariamman Temple: free; early morning to noon, then evening",
+       "sub": "Shoes off. Hours are a pattern from listings, not confirmed.",
+       "flag": "unverified",
+       "track": "b02-sri-mahamariamman"
+      },
+      {
+       "t": "Little India: free; best mid-morning or evening; 45-60 min",
+       "flag": null,
+       "track": "b03-little-india"
+      },
+      {
+       "t": "Goddess of Mercy temple: free, to about 6pm; St George's inside often shut",
+       "sub": "Church grounds are usually open; interior mostly only at services.",
+       "flag": "unverified",
+       "track": "b04-goddess-of-mercy-st-george"
+      },
+      {
+       "t": "Khoo Kongsi: 9am-5pm daily; RM10-15; no booking needed",
+       "sub": "Price not confirmed (official site blocked). Allow 45-60 min.",
+       "flag": "unverified",
+       "track": "b05-khoo-kongsi"
+      },
+      {
+       "t": "Hock Teik Cheng Sin Temple: free; hours unknown; 15 min",
+       "sub": "Look from the doorway if shut.",
+       "flag": "unverified",
+       "track": "b06-hock-teik-1867"
+      },
+      {
+       "t": "Sun Yat-sen Museum: 9am-5pm, RM10; may be closed Sundays",
+       "sub": "2026 hours unconfirmed. Go Sat 28 or Mon 30, not Sun 29.",
+       "flag": "unverified",
+       "track": "b07-armenian-street"
+      },
+      {
+       "t": "Clan jetties: free; go at sunset, 30-45 min; Lim and Tan are quieter",
+       "sub": "Real homes: stay quiet, no drones. Rules not confirmed.",
+       "flag": "unverified",
+       "track": "b08-clan-jetties"
+      },
+      {
+       "t": "Peranakan Mansion: 9:30am-5pm daily, last entry 4:30pm; RM20-25",
+       "sub": "Hours confirmed; price sources differ (old listings say RM10). Walk-in; allow 1-1.5 h.",
+       "flag": "unverified",
+       "track": "b09-peranakan-mansion"
+      },
+      {
+       "t": "Blue Mansion: tours 11am and 3:30pm, RM25; audio tour 11am-6pm",
+       "sub": "Tours sell out: book online. Audio tour limited to 10 guests an hour; bring earphones.",
+       "flag": null,
+       "track": "b10-blue-mansion"
+      },
+      {
+       "t": "Hin Bus Depot: free; grounds 10am-10pm; galleries Mon-Fri 12-7, Sat-Sun 10-7",
+       "sub": "Sunday 29 Nov is the best day: gallery plus market.",
+       "flag": null,
+       "track": "b11-hin-bus-depot"
+      },
+      {
+       "t": "Street art: free, open air; go before 9am to avoid queues",
+       "sub": "52 iron caricatures were installed in 2009; some are gone and the count is unknown.",
+       "flag": "unverified",
+       "track": "b12-street-art"
+      }
+     ]
+    },
+    {
+     "heading": "Hours and prices, continued",
+     "items": [
+      {
+       "t": "Penang Museum @ Macalister: 9am-5pm Sat-Thu, shut Fri; free to 30 Nov",
+       "sub": "Also houses the State Art Gallery. Fee from 1 Dec not known.",
+       "flag": "unverified",
+       "track": "b13-penang-museums"
+      },
+      {
+       "t": "Penang State Museum (Farquhar St): 9am-5pm Sat-Thu, shut Fri; RM25",
+       "sub": "RM25 is the non-Malaysian adult rate; child and senior RM10. Reopened 23 Jul 2026.",
+       "flag": null,
+       "track": "b13-penang-museums"
+      },
+      {
+       "t": "Artisans: Sung Dynasty carver runs DIY sessions; book ahead",
+       "sub": "Joss-stick shop (1 Lorong Muda) 2026 status unknown: call first.",
+       "flag": "unverified",
+       "track": "b14-artisans"
+      },
+      {
+       "t": "Protestant Cemetery: about 8am-5pm, free; bring mosquito repellent",
+       "sub": "Hours from one listing.",
+       "flag": "unverified",
+       "track": "b15-protestant-cemetery"
+      },
+      {
+       "t": "Japanese Cemetery: free; may be locked; short ride from the core",
+       "sub": "Hours unknown.",
+       "flag": "unverified",
+       "track": "b16-japanese-cemetery"
+      },
+      {
+       "t": "Jewish Cemetery: free; often locked; ask the caretaker or look through the gate",
+       "sub": "Hours unknown.",
+       "flag": "unverified",
+       "track": "b17-jewish-cemetery"
+      },
+      {
+       "t": "Fort Cornwallis: reopened 25 Jul 2026; assume daily; pay at gate by card",
+       "sub": "Rate and hours unconfirmed (old: RM20 foreigner, 9am-6:30pm). Allow 30-45 min.",
+       "flag": "unverified",
+       "track": "b18-fort-cornwallis"
+      },
+      {
+       "t": "Kek Lok Si: grounds free; hours and lift price unclear; go in the morning",
+       "sub": "Sources differ: 8:30am-5:30pm vs 24 hours; sky lift RM2 vs RM16. Pagoda about RM2.",
+       "flag": "unverified",
+       "track": "c01-kek-lok-si"
+      },
+      {
+       "t": "Penang Hill funicular: 6:30am-11pm; RM40 return, RM80 express lane",
+       "sub": "Buy online 24 h ahead (sales.penanghill.gov.my) or at the counter. Last car up 10pm.",
+       "flag": null,
+       "track": "c02-penang-hill"
+      },
+      {
+       "t": "The Habitat (summit): 9am-9pm; last entry 5:30pm, later RM18 extra",
+       "sub": "Funicular not included. Price unconfirmed; tree-top walk under partial maintenance.",
+       "flag": "unverified",
+       "track": "c02-penang-hill"
+      },
+      {
+       "t": "Thai and Burmese temples (Pulau Tikus): free; go in the morning",
+       "sub": "Sources differ: Wat grounds about 7am-6pm; Dhammikarama 9am-5pm or 6am-5:30pm.",
+       "flag": "unverified",
+       "track": "c03-thai-burmese-temples"
+      },
+      {
+       "t": "Chettiar and Waterfall Murugan temples: free; shoes off; 513 steps",
+       "sub": "Hours unknown; Grab about 15 min; allow 30 min plus the climb.",
+       "flag": "unverified",
+       "track": "c04-chettiar-temple"
+      }
+     ]
+    },
+    {
+     "heading": "Book ahead",
+     "items": [
+      {
+       "t": "Blue Mansion tours: book online (GlobalTix); they often sell out",
+       "sub": "Fri evening cannot make a tour. Sat 28, Sun 29 or Mon 30 morning before the train.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Train to KL: book at ktmb.com.my now; Platinum sells out at popular hours",
+       "sub": "Cheaper far ahead, dearer within 6 days.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Penang Hill funicular: online ticket at least 24 h ahead",
+       "sub": "Same-day online sales are not allowed; counters still sell.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "The Habitat: book at book.thehabitat.my",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Literary festival: register for the free pass on CloudJoi",
+       "sub": "Paid workshops cost extra.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Auntie Gaik Lean's (1 Michelin star): reserve for dinner",
+       "sub": "Reservation need is assumed, not confirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Sung Dynasty wood carving sessions: book ahead",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Where to eat",
+     "items": [
+      {
+       "t": "Nasi kandar: Hameediyah, 164 Lebuh Campbell, 10:30am-10pm",
+       "sub": "Oldest nasi kandar (1907); Michelin Selected 2027. Friday hours unclear.",
+       "flag": null,
+       "track": "d01-nasi-kandar"
+      },
+      {
+       "t": "Nasi kandar: Deen Maju, 170 Jalan Gurdwara, about 2:30pm-10 or 11pm",
+       "sub": "Michelin Selected 2027. Hours conflict. Next door to Hin Bus Depot.",
+       "flag": null,
+       "track": "d01-nasi-kandar"
+      },
+      {
+       "t": "Assam laksa: Air Itam stall, Jalan Pasar by Air Itam Market, 11am-6pm, RM7",
+       "sub": "Plan Sat or Sun with Kek Lok Si. Sources differ: one blog says weekends only, others daily.",
+       "flag": null,
+       "track": "d02-assam-laksa"
+      },
+      {
+       "t": "Char koay teow: Siam Road Charcoal, Anson Rd and Jalan Siam, afternoons",
+       "sub": "Closed Mon, some listings Sun. Go Sat 28. Also Jin Kor CKT in Joo Hooi Cafe, 9:30am-5pm.",
+       "flag": null,
+       "track": "d03-char-koay-teow"
+      },
+      {
+       "t": "Hokkien mee: 888, 67-A Lebuh Presgrave, late afternoon to night",
+       "sub": "One list says closed Thursday. Fine for Sat or Sun.",
+       "flag": null,
+       "track": "d04-hokkien-mee"
+      },
+      {
+       "t": "Cendol: Penang Road Famous Teochew, Lebuh Keng Kwee, 10am-7pm daily",
+       "sub": "Avoid 2-5pm queues. Kek Seng, 382 Jalan Penang, does ais kacang with durian ice cream.",
+       "flag": null,
+       "track": "d05-cendol"
+      },
+      {
+       "t": "Apom: Ravi's Claypot Apom Manis, Jalan Burma, from 6am",
+       "sub": "Run by one Tamil family since 1922; Michelin Bib. Good Sat or Sun breakfast.",
+       "flag": null,
+       "track": "d06-apom"
+      },
+      {
+       "t": "Nyonya kuih: Moh Teng Pheow, 53 Lebuh Muntri, about 10am-5pm",
+       "sub": "Hours conflict and Mon may be closed. Call +60 12-415 2677.",
+       "flag": "unverified",
+       "track": "d07-nyonya-kuih"
+      },
+      {
+       "t": "Koay chiap and street food: Kimberley St, about 5:30pm-midnight",
+       "sub": "Good for Fri night. Reviews mixed. Source is a Nov 2025 blog.",
+       "flag": null,
+       "track": "d00-hawker"
+      },
+      {
+       "t": "Curry mee: Air Itam Sister Curry Mee, 612T Jalan Air Itam, 6:30-11:30am",
+       "sub": "Closed Tue; cash only; go before 10am. Operation in 2026 not confirmed.",
+       "flag": "unverified",
+       "track": "d00-hawker"
+      },
+      {
+       "t": "Kopitiam breakfast: Toh Soon, lane off Lebuh Campbell, Mon-Sat 8am-6pm",
+       "sub": "Closed Sun. Campbell St status in 2026 unconfirmed.",
+       "flag": "unverified",
+       "track": "d00-hawker"
+      },
+      {
+       "t": "Nutmeg juice and pickles: Chowrasta Market, Penang Road",
+       "sub": "Ground floor; covered, so fine in rain.",
+       "flag": null,
+       "track": "d08-nutmeg"
+      }
+     ]
+    },
+    {
+     "heading": "Bars and live music",
+     "items": [
+      {
+       "t": "Backdoor Bodega, 37 Jalan Gurdwara, from 8pm (pin shop front)",
+       "sub": "Lead only. Drinking age 21, ID checked.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Good Friends Club, 39 Jalan Gurdwara",
+       "sub": "Lead only; hours not given.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "The Canteen at ChinaHouse, 183B Lebuh Victoria: nightly live music",
+       "sub": "Lead only. The ChinaHouse building itself is confirmed open.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Magazine 63, 63 Jalan Magazine: live bands",
+       "sub": "Lead only; Monday status conflicting.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Manchu Bar, 38-40 Jalan Pintal Tali; closed Tue-Wed",
+       "sub": "Lead only; occasional Chinese opera.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "12 Senses (12 Lebuh Presgrave), Mish Mash (24 Muntri St)",
+       "sub": "Leads only; nothing checked.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Also good, no audio",
+     "items": [
+      {
+       "t": "Tan Jetty: quiet long pier with a single hut at the end; free",
+       "sub": "Quieter than Chew Jetty. Sunset is when photographers go. 20 min.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Penang History Gallery: 10am-8pm daily, last entry 7:30pm",
+       "sub": "Malaysian price RM27-29; foreigner price unknown. Allow 1-1.5 h.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Batik Painting Museum, 19 Lebuh Armenian: RM10, about 10am-5 or 6pm",
+       "sub": "Sunday closure unclear. Call +604-262 4800 first.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "ChinaHouse art space: free; cafes and cake counter",
+       "sub": "Current show unconfirmed.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Tropical Spice Garden: Fri-Sun 9am-6pm, Mon-Thu 9am-4:30pm",
+       "sub": "Guided walks 9am and 11am. Hours page may be stale (2023). 40-45 min by Grab.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Suffolk House, Jalan Ayer Itam: Georgian mansion, tours and high tea",
+       "sub": "Hours and fee unconfirmed. Grab about 15 min.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Penang Botanic Gardens: free, about 5am-8pm; not rain-proof",
+       "sub": "Hours unconfirmed. Pairs with the Chettiar and Murugan temples.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Asia Camera Museum, 71 Lebuh Armenian: about 10am-6pm",
+       "sub": "Small; 30 min. Only if rain stops the Armenian St walk.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Teochew Puppet House: 30 min; call +604-262 0377",
+       "sub": "Closed Mon or Wed per listings.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Butterworth Street Art Walk: 400 m lane, free, 24/7",
+       "sub": "Only if you have a spare hour before the train. 2017 reports.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "E&O Hotel lobby and Sarkies Corner: free to walk through",
+       "sub": "Afternoon tea about RM100+, unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Skip or closed",
+     "items": [
+      {
+       "t": "Penang House of Music (KOMTAR): permanently closed since 16 Mar 2024",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Penang Islamic Museum (Syed Alatas Mansion): closed since about 2011",
+       "sub": "Outside view only.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Kong Thai Lai kopitiam, 32 Lebuh Dickens: closed for good 26 Sep 2026",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Apong Guan apom stall: moved to Kuala Lumpur in mid-2026",
+       "sub": "Use Ravi's instead. Headlines only; full article not read.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Penang Straits Oriental Museum: Google lists it closed",
+       "sub": "Do not plan on it.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Crag Hotel on Penang Hill: ruin, unsafe, not open",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Entopia by Night (Thu-Sun 7-10pm, RM40): 45 min away; skip",
+       "sub": "Costs your whole Friday evening.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Fun museums (Upside Down, Wonderfood, 3D trick art): skip",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Penang Fair 2026 is on the mainland from 1 Dec: after you leave",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Batu Ferringhi and National Park: low value for you",
+       "sub": "Muddy treks in the wet season.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "penang-to-kl",
+   "title": "Penang to Kuala Lumpur",
+   "dates": "Mon 30 Nov",
+   "blocks": [
+    {
+     "heading": "Ferry to Butterworth",
+     "items": [
+      {
+       "t": "Ferry George Town to Butterworth: first 7:00am, last 11:30pm",
+       "sub": "Every 20 min peak, 30 min off-peak. Crossing about 15 min. Adult RM2.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Butterworth back to George Town: first 6:30am, last 11:00pm",
+       "sub": "Penang Sentral lists old fares and times (RM1.20, last sailing 8:30pm): ignore.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Expect fewer boats: Teluk Bahang ferry suspended after the 1 Sep collision",
+       "sub": "Whether it is back is not known. Other ferries ran as usual.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Butterworth jetty to the station: 5-10 min on foot through Penang Sentral",
+       "sub": "Allow the ferry plus at least 1 hour before the train. Pay the fare on the Butterworth side.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "ETS trains, Mon 30 Nov",
+     "items": [
+      {
+       "t": "Butterworth to KL Sentral: 7:00am arrives 11:10am; 7:50am Gold arrives 12:15pm",
+       "sub": "Sources differ: older Feb timetable says 11:05am and 12:10pm. Jun 2026 official PDF used.",
+       "flag": null,
+       "track": "k00-train"
+      },
+      {
+       "t": "Express: 1:05pm arrives 4:40pm; fastest, about 3h35",
+       "sub": "Best fit if you want the morning in George Town. Times from the 1 Jun 2026 timetable.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Platinum: 5:15am, 6:30am, 7:00am, 4:05pm, 6:45pm",
+       "sub": "Arrive 9:20am, 10:35am, 11:10am, 8:10pm, 10:50pm. Daily service.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "First ferry leaves George Town 7:00am, so 7:00am and earlier trains are out",
+       "sub": "The 7:50am Gold is tight.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "The 1 Jan 2027 timetable does not apply to you",
+       "sub": "Only the 1 Jun 2026 one is in force.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Fares and booking",
+     "items": [
+      {
+       "t": "Fares: Gold about RM59, Platinum RM79, Express RM85",
+       "sub": "From an unofficial 2026 page (flexi fares); the official KTMB fare page was unreadable.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Book at ktmb.com.my now; not compulsory, but popular trains fill",
+       "sub": "A small KTM ticket office sits at the ferry jetty on the island side.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Journey takes about 4h05 on most trains",
+       "sub": "One 2025 guide says 3h35-4h20.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Other ways",
+     "items": [
+      {
+       "t": "Bus about 5-6 hours, about RM35-45; no scenery advantage",
+       "sub": "Fare is a memory figure; reviews mention hour-long delays.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Flight about 1 hour, from about RM47, about 4 hours door to door",
+       "sub": "Fare seen on AirAsia and Firefly listings; not checked.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuala-lumpur",
+   "title": "Kuala Lumpur",
+   "dates": "30 Nov-6 Dec",
+   "blocks": [
+    {
+     "heading": "What's on these dates",
+     "items": [
+      {
+       "t": "ILHAM: Chia-Wei Hsu, 'Always Ambiguous with the Passage of Time', to 28 Feb 2027",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Islamic Arts Museum: 'Tatreez', Palestinian embroidery, to 25 Apr 2027",
+       "sub": "IAMM also runs Saturday calligraphy classes to 5 Dec: your Genting day.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Muara Arts: 'A-Z of Southeast Asian Art', to 4 Apr 2027",
+       "sub": "Opened 1 Nov 2026.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "National Art Gallery: Recent Acquisitions, Orang Timur and others",
+       "sub": "Tumbuh to 20 Dec; Se-Karang to 31 Dec; long runs into 2027-28.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Merdeka Textile Museum: Puan Azah Aziz Collection, permanent",
+       "sub": "Opened 1 Oct 2026. Patola-to-limar story links to Gujarat.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Muzium Negara: 'Khazanah Kars Malaysia' to 31 Dec",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Galeri PETRONAS preview at Ombak KLCC to 31 Jan 2027",
+       "sub": "Hours and price unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "GDP Campus: Ahmad Zakii Anwar charcoal show to 10 Jan 2027; RM20",
+       "sub": "Wed-Fri 12-8pm, Sat-Sun 10am-6pm; closed Mon-Tue. 79 Jalan Setiabakti.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "The Back Room: Liew Kwai Fei show to 13 Dec; Wed-Sun 12-6pm",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Pasar malam Thu 3 Dec: Jalan Berhala, Brickfields; about 6pm-late",
+       "sub": "Weekday pattern from several lists; hours vary. Check on the day.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Pavilion KL Christmas lights: likely on by early Dec",
+       "sub": "Inferred from prior years; no 2026 announcement.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Malaysian Philharmonic, Sat 5 Dec 8pm, Petronas hall",
+       "sub": "Clashes with your Genting day.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Closed days to plan around",
+     "items": [
+      {
+       "t": "Mon 30 Nov is the worst day: Merdeka Textile, BNM, ILHAM, UR-MU, Seri Negara shut",
+       "sub": "Also shut: GMBB, Godown, Yut Kee, Ho Kow, ICC Pudu, Annalakshmi, Richard Koh.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Mon 30 open: IAMM, Muzium Negara, National Textile, National Art Gallery, BSAS",
+       "sub": "Muara Arts is open per three sources; one says closed.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Tue 1 Dec: Muara Arts and The Back Room are closed",
+       "sub": "Best day for the Lake Gardens cluster: IAMM, Muzium Negara, Seri Negara.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Wed 2 Dec: concert day; Kim Lian Kee may be closed (Wed per Time Out)",
+       "sub": "Sources differ on its days. Muara, ILHAM, BSAS and the museums are open.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Thu 3 Dec: everything runs; best for ILHAM, Merdeka Textile, BNM, UR-MU",
+       "sub": "Taman Connaught pasar malam is Wed: skip it.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Sun 6 Dec: ILHAM open to 5pm; Richard Koh, Wei-Ling, Rumah Penghulu shut",
+       "sub": "Your flight time is not in the notes.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Royal Museum (old Istana Negara) is closed to 31 Jan 2027: gate view only",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "The View at 118 opens 15 Dec: closed for your trip",
+       "sub": "Dates have slipped before.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Hours and prices",
+     "items": [
+      {
+       "t": "Masjid Jamek: non-Muslim visits outside prayer times; robes at the door",
+       "sub": "Hours unconfirmed. LRT Masjid Jamek.",
+       "flag": "unverified",
+       "track": "k02-confluence-masjid-jamek"
+      },
+      {
+       "t": "Sultan Abdul Samad Building: 9am-6pm daily; KL City Gallery inside",
+       "sub": "Ticket price unconfirmed (official price is an image). Free tours 10am, 2pm, 4pm may still run.",
+       "flag": "unverified",
+       "track": "k03-sultan-abdul-samad"
+      },
+      {
+       "t": "Stadium Merdeka: view from outside; inside depends on events",
+       "sub": "Next to Merdeka 118. Pair with the Merdeka Textile Museum.",
+       "flag": "unverified",
+       "track": "k07-stadium-merdeka"
+      },
+      {
+       "t": "Petronas Skybridge: Tue-Sun 9am-9pm, last entry 8:30pm; shut Mon",
+       "sub": "From resellers; price unconfirmed (USD 25 and up). About 1,000 tickets a day: book online.",
+       "flag": "unverified",
+       "track": "k08-petronas-towers"
+      },
+      {
+       "t": "Brickfields: Sri Kandaswamy Kovil; no photos of the shrines",
+       "sub": "NU Sentral mall is connected to KL Sentral and dry. Temple hours not given.",
+       "flag": null,
+       "track": "k09-brickfields"
+      },
+      {
+       "t": "National Art Gallery: free, 9am-5pm daily",
+       "sub": "Sources differ: some say 10am-6pm. Star 2026 list says 9-5.",
+       "flag": null,
+       "track": "k11-malaysian-art"
+      },
+      {
+       "t": "ILHAM Gallery: free; Tue-Sat 11am-7pm, Sun 11am-5pm; shut Mon",
+       "sub": "Last entry 6:30pm. Chia-Wei Hsu show runs to 28 Feb 2027.",
+       "flag": null,
+       "track": "k11-malaysian-art"
+      },
+      {
+       "t": "Islamic Arts Museum: 9:30am-6pm daily, last entry 5:30pm; RM20",
+       "sub": "Students RM10 with ID. No booking. Shut only on the two Hari Raya days.",
+       "flag": null,
+       "track": "n00-iamm-building"
+      },
+      {
+       "t": "Muzium Negara: 9am-5pm daily, last ticket 4:30pm; RM5 foreign adult",
+       "sub": "Open Mon 30 Nov too.",
+       "flag": null,
+       "track": "n12-muzium-negara"
+      },
+      {
+       "t": "Batu Caves: go 7-9am; KTM Komuter from KL Sentral, 30-45 min",
+       "sub": "Cover shoulders and knees; sarong hire at the gate. Macaques snatch food.",
+       "flag": "unverified",
+       "track": "p01-batu-statue-steps"
+      },
+      {
+       "t": "Batu Caves Temple Cave: free; 272 steps; about 6am-9pm",
+       "sub": "Hours from a blog; official hours unconfirmed. Allow 2-3 h. New museum RM13.",
+       "flag": "unverified",
+       "track": "p02-temple-cave"
+      },
+      {
+       "t": "Sri Mahamariamman (Jalan Tun H.S. Lee): about 6am-8:30 or 9pm",
+       "sub": "Sources vary. Small shoe-keeping fee possible. Pasar Seni station, 5 min.",
+       "flag": "unverified",
+       "track": "p05-sri-mahamariamman-kl"
+      }
+     ]
+    },
+    {
+     "heading": "Hours and prices, continued",
+     "items": [
+      {
+       "t": "Thean Hou Temple: free; hours differ by source",
+       "sub": "Sources differ: 9am-6pm vs 8am to 8-10pm. Grab from KL Sentral about 10 min.",
+       "flag": "unverified",
+       "track": "p06-thean-hou"
+      },
+      {
+       "t": "Thaipusam at Batu Caves is Fri 22 Jan 2027: not on your trip",
+       "flag": null,
+       "track": "p04-thaipusam"
+      }
+     ]
+    },
+    {
+     "heading": "Book ahead",
+     "items": [
+      {
+       "t": "Merdeka Textile Museum: RM50 adult; book a slot at merdekatextile.com",
+       "sub": "Walk-ins accepted per the Star. Tue-Sun 10am-6pm, last entry 5:30pm.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Petronas Skybridge: book online; about 1,000 visitors a day",
+       "sub": "Official site would not load; reseller prices only.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "UR-MU: timed online slot at ur-mu.com; RM20, students RM10",
+       "sub": "Foreigner surcharge not confirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "FRIM Forest Skywalk: all visits need booking (skywalk.frim.gov.my)",
+       "sub": "Sat-Thu 8:30am-3:30pm, shut Fri. 2026 fee and status unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Royal Selangor Visitor Centre: book guided tours and workshops",
+       "sub": "Open daily 9am-5pm, free entry. Hammer-a-dish RM80 (30 min); Foundry RM180 (60 min).",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Rumah Penghulu Abu Seman: tours Tue-Sat 11am and 3pm only",
+       "sub": "2 Jalan Stonor; tel 03-2144 9273. Fee not found.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Where to eat",
+     "items": [
+      {
+       "t": "Nasi lemak: Wanjo, 8 Jalan Raja Muda Musa, Kampung Baru; daily 6am-midnight",
+       "sub": "Morning queues. Antarabangsa next door is listed closed.",
+       "flag": null,
+       "track": "q01-nasi-lemak"
+      },
+      {
+       "t": "Nasi lemak ayam goreng: Village Park, 5 Jalan SS21/37, Uptown; about RM13",
+       "sub": "Hours conflict: 6:30am-5:30pm vs 7am-7pm. Likely shut by the show; go for lunch.",
+       "flag": "unverified",
+       "track": "q01-nasi-lemak"
+      },
+      {
+       "t": "Hokkien mee: Kim Lian Kee, 49-51 Jalan Petaling; about 11am-10:30pm",
+       "sub": "Sources differ: Time Out says closed Wed. Pork and lard.",
+       "flag": "unverified",
+       "track": "q02-kl-hokkien-mee"
+      },
+      {
+       "t": "Banana leaf: Vishal, Jalan Scott, Brickfields; bone-marrow curry",
+       "sub": "Hours and 2026 status not confirmed.",
+       "flag": "unverified",
+       "track": "q03-banana-leaf"
+      },
+      {
+       "t": "Banana leaf: Devi's Corner, Jalan Telawi, Bangsar; crab curry",
+       "sub": "Sources differ: 24 hours vs 7am-1am.",
+       "flag": "unverified",
+       "track": "q03-banana-leaf"
+      },
+      {
+       "t": "Pure veg: Annalakshmi, 116 Jalan Berhala; pay what you wish; shut Mon",
+       "sub": "Lunch buffet about 11:30am-3pm; dinner 6-10pm. 2026 hours unconfirmed.",
+       "flag": "unverified",
+       "track": "q03-banana-leaf"
+      },
+      {
+       "t": "Kopitiam: Yut Kee, 1 Jalan Kamunting; Tue-Sun 7:30am-4pm; shut Mon",
+       "sub": "Open since 1928; roti babi, so non-halal. Confirmed in a 12 Aug 2026 list.",
+       "flag": null,
+       "track": "q05-kopitiam"
+      },
+      {
+       "t": "Kopitiam: Ho Kow, 1 Jalan Balai Polis; Tue-Fri 7:30am-2:30pm, Sat-Sun to 4pm",
+       "sub": "Shut Mon. Lai Foong, 138 Jalan Tun H.S. Lee, daily 6:30am-7:30pm.",
+       "flag": null,
+       "track": "q05-kopitiam"
+      },
+      {
+       "t": "Mamak at 11pm: Nasi Kandar Pelita, Jalan Ampang, is 24 hours",
+       "sub": "Any busy mamak will do. Pelita not confirmed.",
+       "flag": "unverified",
+       "track": "q04-mamak"
+      },
+      {
+       "t": "Breakfast hall: ICC Pudu, Tue-Sun about 6am-2pm; shut Mon",
+       "sub": "Go 7-10am, cash. One listing marks it closed: likely stale.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Free vegetarian langar: Gurdwara, 24 Jalan Raja Alang, Chow Kit",
+       "sub": "Three meals a day, open to all. Cover your head; scarves lent.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Jalan Alor evening hawkers, Bukit Bintang: about 5pm to very late",
+       "sub": "Touristy; cash. Hours vary by source.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Bars and live music",
+     "items": [
+      {
+       "t": "Jao Tim, 61 Jalan Sultan: live music; check Instagram that afternoon",
+       "sub": "Lead lists 1 Dec Steve Nanda Quartet, 3 Dec Indo Band Hits. Unconfirmed; 2 Dec clashes.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "No Black Tie, 17 Jalan Mesui: jazz club, older listing Mon-Sat 5pm-1am",
+       "sub": "No 30 Nov-6 Dec line-up found.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "PS150, 150 Jalan Petaling, behind a toy shop",
+       "sub": "Lead only. Drinking age 21, ID checked.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Penrose, The Attic Bar, Her House, Suzie Wong",
+       "sub": "Leads only; Suzie Wong days conflict.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Omakase + Appreciate: walk-in only, shut Sun-Mon",
+       "sub": "Lead only.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Bobo KL, Bangsar: Douglas Lim comedy 30 Nov-2 Dec",
+       "sub": "Lead only.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Alexis Bistro Bangsar; Live Fact for local bands",
+       "sub": "Leads only.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Also good, no audio",
+     "items": [
+      {
+       "t": "Muara Arts: Wed-Mon 10am-6pm, shut Tue; RM50 non-Malaysian adult",
+       "sub": "Book at muaraarts.org or at the door. Opened 1 Nov 2026.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Merdeka Textile Museum: Tue-Sun 10am-6pm; RM50",
+       "sub": "Allow 1.5-2 h. Shut Mon.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "National Textile Museum: 9am-5pm daily; about RM5 foreign adult",
+       "sub": "Price less certain: one source says free.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Bank Negara Museum and Art Gallery: free, Tue-Sun 10am-5pm",
+       "sub": "Weak source (2024 Time Out); no 2026 page. Shut Mon.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "UR-MU Bukit Bintang, 3 Jalan Bedara: 11am-7pm, RM20; shut Mon",
+       "sub": "Five floors, rooftop garden. Also UR-MU @ Toffee with 'TUBUH II'.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Art House Gallery, Central Market Annexe L2: 10:30am-7pm, RM5",
+       "sub": "Borneo tribal art; Sarawak pua kumbu is ikat, kin to patola.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Seri Negara: Tue-Sun 10am-6pm; standard ticket from RM40",
+       "sub": "Former Carcosa mansion. Shut Mon.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "GMBB, 2 Jalan Robertson: Sim Chan 'Infinite-Land', Tue-Sun 10am-6pm",
+       "sub": "Ticketed; RM15 is from a lead and unconfirmed. Free shadow-puppet display on L3.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "REXKL, 80 Jalan Sultan: BookXcess daily 10am-10pm, free; a rain stop",
+       "sub": "Old cinema turned bookshop. 20 min.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Royal Selangor Visitor Centre, Setapak: 9am-5pm daily; free entry",
+       "sub": "Pewter and tin story; rain-proof.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Sri Kandaswamy Kovil and Buddhist Maha Vihara, Brickfields",
+       "sub": "Hours not found. Jaffna and Sinhalese railway-era communities.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Masjid Negara: Tue-Thu about 9:30-11:30am is the safe slot",
+       "sub": "Non-Muslim hours unconfirmed. Robes lent at the visitor entrance.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Skip or closed",
+     "items": [
+      {
+       "t": "Royal Museum: shut to 31 Jan 2027; gate view only",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Nasi Lemak Antarabangsa, Kampung Baru: listed closed",
+       "sub": "Time Out marks it closed; use Wanjo.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Coliseum Cafe, Jalan TAR: closed for good June 2021",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Batu Caves Dark Cave: closed to tours, about 3 years",
+       "sub": "No reopening notice found.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "REXPERIENCE digital art, RM60: not worth it",
+       "sub": "Hours conflict too.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Panggung Bandaraya: look at the facade only",
+       "sub": "2026 operating status unknown.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Telekom Museum: treat as outside-only",
+       "sub": "Reported shut in recent years.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "The Godown Arts Centre: no show listed for your dates",
+       "sub": "Shut Mondays.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Merdekarya (PJ): far from the concert; skip",
+       "sub": "2026 status unknown.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Petrosains (Suria KLCC): low priority; may have changed",
+       "sub": "Status unknown.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "concert-night",
+   "title": "Concert night",
+   "dates": "Wed 2 Dec",
+   "blocks": [
+    {
+     "heading": "Venue and times",
+     "items": [
+      {
+       "t": "Joji, Solaris Tour: Wed 2 Dec, 8-10pm at idea Live Arena",
+       "sub": "8-10pm is a listing time, not a door time. Ticket sold out or not: not checked.",
+       "flag": "unverified",
+       "track": "k12-concert-day"
+      },
+      {
+       "t": "Address: Level 2, 3 Damansara, Jalan SS20/27, Petaling Jaya",
+       "sub": "Not Bukit Jalil, and not Inspire Live Arena (IOI Mall Damansara).",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Door time: not found; check your Onion Production ticket email",
+       "sub": "Other idea Live Arena shows opened gates about 5pm for 8pm. Indicative only.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Bags: small bag only; assume no big cameras or outside drinks",
+       "sub": "No venue rule found; this is a guess from Malaysian norms. QR ticket is single-entry.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Getting there and back",
+     "items": [
+      {
+       "t": "Train: TTDI MRT (Kajang Line), then 14 min walk",
+       "sub": "Sources differ: one says 23 min. T813 feeder bus; bus stop PJ728 is 5 min on foot.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Last trains from TTDI: to Kajang 11:50pm; station closes 11:45pm",
+       "sub": "Be on the platform by 11:40pm. To Kwasa Damansara 12:24am. Other pages say midnight: sources differ.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Kajang-bound trains reach Muzium Negara, Pasar Seni, Merdeka, Bukit Bintang",
+       "sub": "Show ends about 10pm; exit queue plus walk means 10:40-11:15pm trains.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Backup: Grab, but order from the TTDI station area, not the mall",
+       "sub": "No official pickup point published; mall surge pricing is likely.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Car parking at 3 Damansara: RM1 for the first 3 hours on weekdays",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Food before and after",
+     "items": [
+      {
+       "t": "Before: Village Park, 5 Jalan SS21/37, Uptown; nasi lemak ayam goreng",
+       "sub": "Likely shut by evening; arrive by 5:30pm or have it for lunch. Hours conflict.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "After: Damansara Uptown Hokkien Mee, 117-121 Jalan SS21/37; to 1am",
+       "sub": "Mon-Thu 2:30pm-1am; about RM14-16; pork lard. About 5 min by Grab.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Before: Aunty Manju's, TTDI; banana leaf, mutton bone-marrow curry",
+       "sub": "2016 listing; still operating and hours unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "In the mall: Kafe Ruuma about 10am-10pm; Euro Deli SS20 11am-10pm",
+       "sub": "Old listings. Nothing confirmed open after 10:30pm on Jalan SS20.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Late supper: Damansara Uptown is a 24-hour mamak zone",
+       "sub": "Specific shop not confirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Bars on the concert side: 61 Monarchy and Skullduggery (PJ/Damansara)",
+       "sub": "Lead only.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Plan the day",
+     "items": [
+      {
+       "t": "Wed 2 Dec daytime: Muara, ILHAM, BSAS, IAMM and the museums are open",
+       "sub": "Muara is shut Tue only.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Skip Taman Connaught pasar malam tonight",
+       "flag": null,
+       "track": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "malacca",
+   "title": "Malacca",
+   "dates": "Fri 4 Dec (overnight)",
+   "blocks": [
+    {
+     "heading": "Getting there and around",
+     "items": [
+      {
+       "t": "KL to Malacca: bus from TBS to Melaka Sentral, RM12-23, about 2h10-2h30",
+       "sub": "Book the night before. Last departures: Melor 11pm, KKKL 10:30pm. Aggregator data.",
+       "flag": null,
+       "track": "m00-road"
+      },
+      {
+       "t": "No train to Malacca; the nearest station is 35-40 km away",
+       "sub": "Distance is unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Melaka Sentral to Dutch Square: Grab about 15-20 min, RM12-18",
+       "sub": "City bus RM1-1.50 needs a Touch 'n Go card. Fares unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "The core is walkable; use Grab for Chitty, Portuguese Settlement, Bukit Cina",
+       "sub": "Straits Mosque and Klebang are Grab trips too.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Grab straight from KL: about 2 hours, RM150-250",
+       "sub": "A guess; not checked.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Why overnight: Friday midday is lost to prayers; the evening is the best part",
+       "sub": "Saturday morning gives you Bukit Cina, Chitty and Villa Sentosa.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "What's on these dates",
+     "items": [
+      {
+       "t": "Jonker Walk night market: Fri-Sun, about 6pm-midnight",
+       "sub": "Two 2026 guides say it runs; no official schedule. One older source says Fri-Sat only.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Bila Larut Malam (late museum night): first Saturday, so likely 5 Dec",
+       "sub": "Inferred; no list yet. You are in Genting.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "School holidays start Sat 5 Dec (Fri 4 Dec in some states)",
+       "sub": "Expect heavier crowds on Fri 4. Inference from the school calendar.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Christmas events at Kampung Portugis: usually, no dates yet",
+       "sub": "Melaka tourism says December programmes are planned.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Sunset about 7pm; Straits Mosque is the sunset spot",
+       "sub": "Visits 5-6:30pm Sat-Thu per one guide; Friday not found.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Closed days to plan around",
+     "items": [
+      {
+       "t": "Friday midday gap: museums may shut about 12:15-2:45pm",
+       "sub": "PERZIM site shows no break; older sources do. Sources differ: see museums before 12.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Mosques: assume closed to visitors 12-2:30pm for Friday prayers",
+       "sub": "Kampung Kling, Kampung Hulu, Straits Mosque. Not checked per mosque.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Christ Church closes 1-1:30pm; museums Tue-Sun; Chitty Museum shut Mon-Tue",
+       "sub": "Friday is open for all of them.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Hang Tuah Centre: shut Fri about 12:45-2:45pm",
+       "sub": "From a 2018 visit.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Villa Sentosa: not Fri 12-3pm; it is a private home",
+       "sub": "Hours conflict across sources.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Use the gap for Baba and Nyonya tour, Heeren Street, Cheng Hoon Teng, lunch",
+       "sub": "Privately run sites stay open.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Hours and prices",
+     "items": [
+      {
+       "t": "Dutch Square: Stadthuys RM20; Christ Church free, Tue-Sat 9am-4:30pm",
+       "sub": "Stadthuys on Friday: split 9am-12:15pm and 2:45-5:30pm (secondary). Church shuts 1-1:30pm.",
+       "flag": "unverified",
+       "track": "m02-dutch-square"
+      },
+      {
+       "t": "St Paul's Hill: open air, free; go before 11am; 40 min",
+       "sub": "Steep climb. Hours unconfirmed.",
+       "flag": "unverified",
+       "track": "m03-st-pauls-hill"
+      },
+      {
+       "t": "A Famosa gate (Porta de Santiago): open air, free; 15 min",
+       "flag": null,
+       "track": "m04-a-famosa"
+      },
+      {
+       "t": "Cheng Hoon Teng: free; about 7am-7pm",
+       "sub": "One undated listing. Busiest at afternoon prayers.",
+       "flag": "unverified",
+       "track": "m05-cheng-hoon-teng"
+      },
+      {
+       "t": "Kampung Kling Mosque: free; not Friday 12-2:30pm",
+       "sub": "One guide gives limited Friday access 12-2pm. Cover up; carry a scarf.",
+       "flag": "unverified",
+       "track": "m06-kampung-kling-mosque"
+      },
+      {
+       "t": "Sri Poyyatha Vinayagar temple: free; shoes off",
+       "sub": "Hours unconfirmed. Open in the Friday midday gap.",
+       "flag": "unverified",
+       "track": "m07-vinayagar-temple"
+      },
+      {
+       "t": "Bukit Cina: open air, free; hot after 9am; 45-60 min",
+       "sub": "Go early Saturday.",
+       "flag": null,
+       "track": "m08-bukit-cina"
+      },
+      {
+       "t": "Baba and Nyonya Museum: Fri 10am-4:15pm; shut Tue; RM18-25",
+       "sub": "Official site. Another file says Tue, Mon or none: sources differ. Weekend adult RM25.",
+       "flag": null,
+       "track": "m09-baba-nyonya-museum"
+      },
+      {
+       "t": "Kampung Chitty and Chitty Museum: museum 9am-5pm, RM2, shut Mon-Tue",
+       "sub": "Old sources; may be shut unannounced. Chitties eat vegetarian on Fridays.",
+       "flag": "unverified",
+       "track": "m10-kampung-chitty"
+      },
+      {
+       "t": "Portuguese Settlement museum: free; Fri 10am-10pm; shut Mon",
+       "sub": "One source. St Peter's Church hours unknown.",
+       "flag": "unverified",
+       "track": "m11-portuguese-settlement"
+      },
+      {
+       "t": "Kampung Morten and Villa Sentosa: free, donation; not Fri 12-3pm",
+       "sub": "Sources differ on hours. Go Fri after 3pm or Sat after 10am.",
+       "flag": "unverified",
+       "track": "m12-kampung-morten"
+      },
+      {
+       "t": "Jonker Walk and Heeren Street: night market Fri 6pm-midnight",
+       "sub": "No official 2026 schedule. Arrive about 7pm; crowded from 8pm; pickpockets.",
+       "flag": "unverified",
+       "track": "m13-heeren-jonker"
+      }
+     ]
+    },
+    {
+     "heading": "Book ahead",
+     "items": [
+      {
+       "t": "Baba and Nyonya Museum tour: book ahead; +606 282 1273",
+       "sub": "Tour times and foreigner prices are not published online.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Cheng Ho Museum: book at chengho.my/book",
+       "sub": "Not compulsory per the notes.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Genting bus (707 Inc) and the glass-floor cable car: buy by today",
+       "sub": "Details in the Genting section.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "KL to Malacca bus: book online the night before",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Where to eat",
+     "items": [
+      {
+       "t": "Chicken rice balls: Chung Wah, 18 Jalan Hang Jebat; from 8am; queues 9am+",
+       "sub": "Go before 11am. Hours conflict; one listing says closed Tue-Wed. Have a fallback.",
+       "flag": "unverified",
+       "track": "m14-chicken-rice-balls"
+      },
+      {
+       "t": "Chicken rice balls: Hoe Kee, Jalan Hang Jebat",
+       "sub": "Hours conflict; one reviewer found it shut.",
+       "flag": "unverified",
+       "track": "m14-chicken-rice-balls"
+      },
+      {
+       "t": "Nyonya laksa: Nancy's Kitchen, 13 Jalan KL 3/8, Taman Kota Laksamana",
+       "sub": "Shut Tue; tel +606 283 6099. Hours conflict; 2026 status unconfirmed.",
+       "flag": "unverified",
+       "track": "m15-nyonya-laksa"
+      },
+      {
+       "t": "Nyonya set meals: Amy Heritage, 75 Jalan Melaka Raya 24; shut Mon",
+       "sub": "11:30am-2:30pm and 6-8pm; booking advised. One blog only.",
+       "flag": "unverified",
+       "track": "m15-nyonya-laksa"
+      },
+      {
+       "t": "Cendol with gula Melaka: Jonker 88, on Jonker Street",
+       "sub": "Hours and 2026 status not found.",
+       "flag": "unverified",
+       "track": "m16-cendol-gula-melaka"
+      },
+      {
+       "t": "Kristang food: The Majestic Malacca on the river",
+       "sub": "Curry debal is a December dish. Confirmed on the official site.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Kristang: Medan Portugis, Portuguese Settlement, evenings",
+       "sub": "Restaurant names unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Satay celup: McQuek's or Ban Lee Siang",
+       "sub": "Named in 2021 reports; neither checked for 2026.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Saturday breakfast: putu piring at Tengkera, Jalan Tengkera",
+       "sub": "Reader tip only.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Chitty food: no public restaurant in the village",
+       "sub": "Ask melakachetti.com about home meals; unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Bars and live music",
+     "items": [
+      {
+       "t": "Sin Hiap Hin, 5 Kampung Jawa: century-old bar, about 9am-6pm",
+       "sub": "Call first; the gate stays shut otherwise. From a 2023 Tatler list. Not halal.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "The Old Merchant, 88 Jalan Kampung Pantai: Fri-Sat 6pm-2am",
+       "sub": "Chinese speakeasy on the river. Drinking age 21, ID checked.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Budi, 16 Kampung Jawa: local-fruit cocktails; Wed-Sun 4pm-midnight",
+       "sub": "Call +6017 718 8269.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "The Sandman, 32 Jalan Kampung Hulu: hidden bar; 6pm-midnight",
+       "sub": "Not on Google Maps; the owner meets you in the street.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Yu Neighbourhood: Friday status conflicting",
+       "sub": "Lead only.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Also good, no audio",
+     "items": [
+      {
+       "t": "Sultanate Palace Museum: Tue-Sun 9am-5:30pm, RM20",
+       "sub": "Last entry 4:30pm. See it before the Friday gap.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Maritime Museum (Flor de la Mar): RM20, Tue-Sun 9am-5:30pm",
+       "sub": "Ticket also covers the Navy museum.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Cheng Ho Cultural Museum: Fri-Sun 9:30am-6pm; RM15",
+       "sub": "Last entry 5:15pm. The old RM20 is wrong.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Tham Siew Inn Artist Gallery, 49 Jalan Tun Tan Cheng Lock",
+       "sub": "Tue-Sun 10am-6pm. A watercolourist's house and gallery.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Balai Seni Lukis Melaka (state art gallery) and Muzium Belia: RM10",
+       "sub": "December exhibition not known.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Wah Aik shoemaker, 92 Jalan Tun Tan Cheng Lock: beaded slippers from RM350",
+       "sub": "Running per 2025 reports; call ahead.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "The Royal Press letterpress museum, 29 Jalan Hang Jebat",
+       "sub": "One aggregator: 10am-5pm, free.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Orangutan House art shop, 59 Jalan Hang Jebat: free to enter",
+       "sub": "Hours not found.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Melaka River cruise: 9am-11pm, about 45 min, RM30",
+       "sub": "RM30 is a Jan 2024 price. Best at dusk.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Hang Tuah mausoleums and centre: museum RM20",
+       "sub": "Friday break reported 12:45-2:45pm.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Proclamation of Independence Memorial: usually free; 30 min",
+       "sub": "Hours unconfirmed; likely a midday Friday break.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "St John's Fort: free, daily; Grab about 3 km",
+       "sub": "Sunset view partly blocked by trees.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Skip or closed",
+     "items": [
+      {
+       "t": "Straits Chinese Jewellery Museum, 108 Heeren St: likely permanently closed",
+       "sub": "Two listings say closed; some still list it open. Look at the facade.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Capitol Satay, Lorong Bukit Cina: closed Nov 2021",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "The Shore and Menara Taming Sari: skip unless short of time",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Baboon House: no source; skip",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "genting-highlands",
+   "title": "Genting Highlands",
+   "dates": "Sat 5 Dec",
+   "blocks": [
+    {
+     "heading": "Getting there from Malacca",
+     "items": [
+      {
+       "t": "Direct bus: 707 Inc, Melaka Sentral to Awana (GHPO), leaves 10:30am",
+       "sub": "RM65 on busonlineticket; other pages say RM40-55. Arrives about 2:08pm (3h40). Runs Saturday? Unconfirmed.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Be at Melaka Sentral by 10am: leave the old town about 9:30am",
+       "sub": "Grab to Melaka Sentral about 15-20 min, RM12-18.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Book at book.707-inc.com or busonlineticket; keep the confirmation",
+       "sub": "Counters: Melaka Sentral +606 2863 707; Genting +6016 7211 707.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Backup: bus to TBS (about 2h15), then the RWG bus from TBS to Awana",
+       "sub": "Not re-checked; Go Genting also runs from Gombak, Pudu Sentral.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Awana cable car then goes up: RM11 one-way, 7am-11pm",
+       "sub": "Get off at Chin Swee station free, then continue to SkyAvenue.",
+       "flag": null,
+       "track": "g01-lim-goh-tong-road"
+      }
+     ]
+    },
+    {
+     "heading": "Back to KL",
+     "items": [
+      {
+       "t": "Last bus GHPO to KL Sentral: be aboard by 9:15pm",
+       "sub": "Main table says 10:30pm; AeroBus table says 9:15pm. Saturday changes not stated: sources differ.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Bus only RM10; about 1 hour; buses every 30-60 min",
+       "sub": "Cable car runs to 11pm; the bus is the limit.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "From KL Sentral: LRT or Grab to the hotel",
+       "sub": "Grab from Genting to central KL about RM60-90, a memory figure.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "What's on these dates",
+     "items": [
+      {
+       "t": "Winter Wonderland: 20 Nov-3 Jan; free; SkyWorlds Christmas events",
+       "sub": "Christmas Trail Challenge starts 18 Dec.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Snowfall at Liberty Lane: evening sessions, first about 7:30pm",
+       "sub": "2026 times unconfirmed (2025 ran 7:30pm to 11:30pm); lead says Sat 7:30-10:30pm: sources differ.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Night Safari: Fri-Sat 7pm; reserve on +6019 388 0390",
+       "sub": "Registration 6:45pm; weather permitting; 90-120 min. No price found.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "First weekend of school holidays: expect crowds and cable car queues",
+       "sub": "Inference from the school calendar.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Closed days to plan around",
+     "items": [
+      {
+       "t": "SkyWorlds theme park: 10am-6pm, shut Tuesdays; open Sat 5 Dec",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Awana SkyWay maintenance in Dec: no notice found",
+       "sub": "Recheck rwgenting.com/en/advisory.html on 3-4 Dec. If closed, Genting Skyway at Sky Sentral, 9am-7pm.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Road closure for the Bentong marathon: date not shown",
+       "sub": "Check the advisory page.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Hours and prices",
+     "items": [
+      {
+       "t": "Awana SkyWay: 7am-11pm; RM11 one-way, RM19 return",
+       "sub": "Express RM17/32. Seniors RM6/10.",
+       "flag": null,
+       "track": "g01-lim-goh-tong-road"
+      },
+      {
+       "t": "Glass-floor cabin: RM32 one-way; online RM29, buy 1 day ahead",
+       "sub": "So buy by Fri 4 Dec. Six people a cabin, board at Lane B.",
+       "flag": null,
+       "track": "g01-lim-goh-tong-road"
+      },
+      {
+       "t": "Chin Swee Temple: free; hours unclear; Galleria 8:30am-5pm daily",
+       "sub": "Sources differ: 7am-7pm, 6am-10pm, 9am-6pm. Allow time before the Galleria shuts.",
+       "flag": "unverified",
+       "track": "g02-chin-swee-temple"
+      },
+      {
+       "t": "Awana Trail: 8am-3pm, last entry 2pm, 2 km, 45-60 min; about RM35",
+       "sub": "A 2pm arrival makes it a stretch. Price from a third party.",
+       "flag": "unverified",
+       "track": "g03-cloud-forest"
+      },
+      {
+       "t": "Clearwater Way: guided, 9am only: not possible on your timing",
+       "sub": "Third-party price about RM75.",
+       "flag": "unverified",
+       "track": "g03-cloud-forest"
+      }
+     ]
+    },
+    {
+     "heading": "Book ahead",
+     "items": [
+      {
+       "t": "707 bus ticket: book now; confirm it runs on Sat",
+       "sub": "RM65 planning figure.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Glass-floor cable car: online by Fri 4 Dec",
+       "sub": "Not sold same day online.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Night Safari slot if you want it: +6019 388 0390",
+       "sub": "Choose it or the snowfall, not both.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "What to wear",
+     "items": [
+      {
+       "t": "Bring a light jacket, closed shoes and an umbrella",
+       "sub": "Summit about 15-22 C with mist; sources disagree (12-18 C to 20-28 C).",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Where to eat",
+     "items": [
+      {
+       "t": "Eat at SkyAvenue (cable car station, Level 4)",
+       "sub": "Fine for lunch and rain. Dinner before the 9:15pm bus.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Gohtong Jaya restaurants: no venue confirmed; skip on a 2pm arrival",
+       "sub": "One-road town of restaurants and fruit stalls (2015).",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Bars and live music",
+     "items": [
+      {
+       "t": "Casino walk-through: 21+, passport, smart casual, closed shoes",
+       "sub": "Rules from a travel blog. Muslims are barred from gaming.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Winter Wonderland live performances and parades: dates and times not given",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Also good, no audio",
+     "items": [
+      {
+       "t": "Chin Swee Galleria on the Sky Terrace: self-guided; Lim Goh Tong story",
+       "sub": "Opened 2026 for the temple's 50th. Daily 8:30am-5pm.",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "Ghost-story lore: Amber Court is a private residence; do not enter",
+       "sub": "Security patrols it.",
+       "flag": null,
+       "track": null
+      }
+     ]
+    },
+    {
+     "heading": "Skip or closed",
+     "items": [
+      {
+       "t": "SkyWorlds theme park: RM168 online, RM198 walk-in; skippable for you",
+       "flag": null,
+       "track": null
+      },
+      {
+       "t": "'RM20 per ride from 5 Dec' promo: not on the official page",
+       "sub": "From a lead; treat as false until shown.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Genting Strawberry Leisure Farm: may be closed",
+       "sub": "One site marks it permanently closed; no news found.",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Awana Bio Park: no current source; skip",
+       "flag": "unverified",
+       "track": null
+      },
+      {
+       "t": "Gunung Bunga Buah: closed to hikers",
+       "sub": "Lead only.",
+       "flag": "unverified",
+       "track": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
